@@ -1,0 +1,10 @@
+<resources>
+    <string-array name="task_categories">
+        <item>Work</item>
+        <item>Personal</item>
+        <item>Study</item>
+        <item>Shopping</item>
+        <item>Health</item>
+        <item>Other</item>
+    </string-array>
+</resources>
